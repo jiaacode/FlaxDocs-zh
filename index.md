@@ -4,7 +4,7 @@
 <div class="frontpage">
 
 <div class="frontpage-section">
-<a href="manual/index.md"><img src="manual/physics/media/icon.jpg"></a>
+<a href="manual-zh/index.md"><img src="manual/physics/media/icon.jpg"></a>
 <h3><a href="manual-zh/index.md">使用手册</a></h3>
 <p>学习如何使用 Flax Engine 开发游戏!</p>
 </div>
