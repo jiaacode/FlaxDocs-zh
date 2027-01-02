@@ -14,8 +14,8 @@ This repository is a community-maintained Chinese translation of the official [F
 
 ## ⚠️ 说明 
 
-本翻译为**非官方**版本，基于官方文档，遵循 **CC BY 4.0** 许可协议进行翻译。  
-This is an **unofficial** translation, based on the official documentation and shared under the **CC BY 4.0** license.
+本翻译为**非官方**版本，基于官方文档，人工与机器翻译结合，遵循 **CC BY 4.0** 许可协议进行翻译。  
+This is an **unofficial** translation, based on the official documentation ,combining human and machine translation and shared under the **CC BY 4.0** license.
 
 如需最准确的信息，请以官方英文文档为准。  
 Please refer to the official English documentation for the most accurate and up-to-date information.
